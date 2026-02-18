@@ -1,0 +1,151 @@
+Invoice_ID,Client_Name,Amount_Due,Status
+INV-2024001,Cascade Enterprises,45085.17,Pending
+INV-2024002,Global Logistics Ltd.,3924.63,Partial
+INV-2024003,Atlas Construction,15132.92,Partial
+INV-2024004,Quantum Analytics,12692.39,Overdue
+INV-2024005,Summit Healthcare,49968.83,Cancelled
+INV-2024006,TechStart Inc.,12050.98,Pending
+INV-2024007,Atlas Construction,14969.65,Pending
+INV-2024008,Acme Corporation,48902.74,Pending
+INV-2024009,Blue Ocean Retail,652.87,Cancelled
+INV-2024010,Metro Services Co.,37297.27,Paid
+INV-2024011,Atlas Construction,37322.31,Overdue
+INV-2024012,Riverdale Partners,14488.16,Overdue
+INV-2024013,Atlas Construction,40146.11,Paid
+INV-2024014,Summit Healthcare,31139.34,Pending
+INV-2024015,Quantum Analytics,38431.67,Pending
+INV-2024016,Global Logistics Ltd.,31505.34,Partial
+INV-2024017,Stellar Finance,2211.27,Overdue
+INV-2024018,Acme Corporation,29083.8,Overdue
+INV-2024019,TechStart Inc.,45503.98,Paid
+INV-2024020,Vertex Solutions,8988.09,Paid
+INV-2024021,Horizon Media Group,43853.91,Paid
+INV-2024022,Horizon Media Group,45695.98,Overdue
+INV-2024023,Blue Ocean Retail,45723.94,Partial
+INV-2024024,Metro Services Co.,14933.29,Cancelled
+INV-2024025,Metro Services Co.,5979.69,Partial
+INV-2024026,Global Logistics Ltd.,37769.04,Paid
+INV-2024027,Stellar Finance,36279.78,Partial
+INV-2024028,Apex Consulting,40278.24,Paid
+INV-2024029,Metro Services Co.,19880.08,Paid
+INV-2024030,TechStart Inc.,22875.6,Pending
+INV-2024031,Stellar Finance,13292.53,Paid
+INV-2024032,Stellar Finance,47029.52,Paid
+INV-2024033,Summit Healthcare,23705.97,Pending
+INV-2024034,Horizon Media Group,16568.31,Pending
+INV-2024035,Stellar Finance,3395.05,Overdue
+INV-2024036,Riverdale Partners,35128.59,Pending
+INV-2024037,TechStart Inc.,7203.91,Partial
+INV-2024038,Blue Ocean Retail,49797.39,Paid
+INV-2024039,Summit Healthcare,44391.15,Paid
+INV-2024040,Cascade Enterprises,18707.82,Partial
+INV-2024041,Quantum Analytics,47312.21,Paid
+INV-2024042,Quantum Analytics,36398.31,Cancelled
+INV-2024043,Stellar Finance,5176.33,Pending
+INV-2024044,Vertex Solutions,46967.89,Paid
+INV-2024045,Quantum Analytics,18683.87,Paid
+INV-2024046,Summit Healthcare,42808.65,Paid
+INV-2024047,Stellar Finance,18524.91,Partial
+INV-2024048,Stellar Finance,18094.02,Paid
+INV-2024049,Summit Healthcare,48418.29,Partial
+INV-2024050,Apex Consulting,22872.19,Pending
+INV-2024051,Stellar Finance,32064.77,Partial
+INV-2024052,Acme Corporation,39393.03,Paid
+INV-2024053,Global Logistics Ltd.,39402.16,Paid
+INV-2024054,Apex Consulting,38316.58,Paid
+INV-2024055,Summit Healthcare,40699.39,Paid
+INV-2024056,Metro Services Co.,7590.82,Partial
+INV-2024057,Acme Corporation,14044.42,Partial
+INV-2024058,Global Logistics Ltd.,27125.72,Overdue
+INV-2024059,TechStart Inc.,33137.62,Paid
+INV-2024060,Acme Corporation,18072.55,Overdue
+INV-2024061,Atlas Construction,16357.63,Paid
+INV-2024062,Acme Corporation,6556.24,Paid
+INV-2024063,TechStart Inc.,37346.85,Pending
+INV-2024064,Metro Services Co.,18261.44,Pending
+INV-2024065,Cascade Enterprises,25315.97,Partial
+INV-2024066,Acme Corporation,36430.34,Partial
+INV-2024067,Stellar Finance,26192.2,Pending
+INV-2024068,Acme Corporation,3276.06,Pending
+INV-2024069,Vertex Solutions,21457.11,Paid
+INV-2024070,Quantum Analytics,45507.62,Paid
+INV-2024071,TechStart Inc.,16275.06,Paid
+INV-2024072,Global Logistics Ltd.,13932.05,Pending
+INV-2024073,Horizon Media Group,35679.6,Paid
+INV-2024074,Atlas Construction,26645.2,Pending
+INV-2024075,Atlas Construction,21652.42,Overdue
+INV-2024076,TechStart Inc.,42676.44,Pending
+INV-2024077,Metro Services Co.,27678.93,Cancelled
+INV-2024078,Vertex Solutions,22714.86,Paid
+INV-2024079,Pioneer Manufacturing,41414.11,Paid
+INV-2024080,Quantum Analytics,4980.52,Paid
+INV-2024081,Stellar Finance,12930.77,Partial
+INV-2024082,Stellar Finance,46168.51,Paid
+INV-2024083,Apex Consulting,4496.88,Paid
+INV-2024084,Quantum Analytics,37005.1,Overdue
+INV-2024085,Horizon Media Group,3234.05,Partial
+INV-2024086,Horizon Media Group,16649.89,Paid
+INV-2024087,Pioneer Manufacturing,43711.97,Partial
+INV-2024088,Vertex Solutions,43437.58,Overdue
+INV-2024089,Blue Ocean Retail,30120.4,Paid
+INV-2024090,Atlas Construction,25493.77,Paid
+INV-2024091,Cascade Enterprises,11406.18,Paid
+INV-2024092,Apex Consulting,27924.21,Paid
+INV-2024093,Blue Ocean Retail,28811.48,Overdue
+INV-2024094,Apex Consulting,28158.04,Overdue
+INV-2024095,Atlas Construction,30775.27,Pending
+INV-2024096,Acme Corporation,30547.5,Pending
+INV-2024097,Quantum Analytics,13555.52,Paid
+INV-2024098,Quantum Analytics,38179.87,Partial
+INV-2024099,Pioneer Manufacturing,553.76,Cancelled
+INV-2024100,Atlas Construction,32952.9,Paid
+INV-2024101,Quantum Analytics,31750.31,Paid
+INV-2024102,Quantum Analytics,26641.51,Paid
+INV-2024103,Cascade Enterprises,17209.58,Paid
+INV-2024104,Quantum Analytics,16388.05,Partial
+INV-2024105,Atlas Construction,4476.61,Paid
+INV-2024106,Global Logistics Ltd.,37783.18,Paid
+INV-2024107,TechStart Inc.,13787.12,Pending
+INV-2024108,Cascade Enterprises,30452.03,Paid
+INV-2024109,Summit Healthcare,37808.42,Paid
+INV-2024110,Vertex Solutions,5766.77,Pending
+INV-2024111,Atlas Construction,24459.98,Pending
+INV-2024112,Acme Corporation,11220.79,Partial
+INV-2024113,Acme Corporation,632.43,Paid
+INV-2024114,Summit Healthcare,38425.64,Overdue
+INV-2024115,Blue Ocean Retail,16574.09,Paid
+INV-2024116,Quantum Analytics,21675.09,Paid
+INV-2024117,Horizon Media Group,35257.65,Pending
+INV-2024118,Apex Consulting,33485.4,Paid
+INV-2024119,Vertex Solutions,43122.78,Paid
+INV-2024120,Acme Corporation,23122.77,Paid
+INV-2024121,Pioneer Manufacturing,28894.02,Pending
+INV-2024122,Quantum Analytics,32097.05,Paid
+INV-2024123,Vertex Solutions,1287.61,Paid
+INV-2024124,Metro Services Co.,47393.81,Pending
+INV-2024125,Quantum Analytics,46008.55,Paid
+INV-2024126,Apex Consulting,5516.69,Paid
+INV-2024127,Vertex Solutions,26317.14,Paid
+INV-2024128,Blue Ocean Retail,37353.79,Paid
+INV-2024129,Metro Services Co.,8614.6,Pending
+INV-2024130,TechStart Inc.,26647.59,Paid
+INV-2024131,Metro Services Co.,17631.42,Overdue
+INV-2024132,Apex Consulting,32360.79,Paid
+INV-2024133,TechStart Inc.,7535.6,Paid
+INV-2024134,Atlas Construction,7855.27,Overdue
+INV-2024135,TechStart Inc.,9063.02,Overdue
+INV-2024136,Cascade Enterprises,23331.67,Pending
+INV-2024137,Atlas Construction,22583.04,Partial
+INV-2024138,Atlas Construction,32238.84,Partial
+INV-2024139,Pioneer Manufacturing,43246.28,Pending
+INV-2024140,Global Logistics Ltd.,22128.2,Pending
+INV-2024141,Stellar Finance,15315.32,Paid
+INV-2024142,Acme Corporation,17759.13,Paid
+INV-2024143,Cascade Enterprises,22732.71,Paid
+INV-2024144,Apex Consulting,14532.08,Pending
+INV-2024145,Apex Consulting,4742.25,Pending
+INV-2024146,Vertex Solutions,23269.91,Pending
+INV-2024147,Metro Services Co.,37011.32,Paid
+INV-2024148,Riverdale Partners,40538.34,Pending
+INV-2024149,Pioneer Manufacturing,30349.04,Pending
+INV-2024150,Acme Corporation,22663.52,Overdue
